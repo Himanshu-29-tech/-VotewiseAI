@@ -42,7 +42,7 @@ const ChatAssistant = () => {
 
     try {
       // Connect to backend API
-      const response = await axios.post('http://localhost:5000/api/chat', {
+      const response = await axios.post('/api/chat', {
         message: userMsg,
         language: i18n.language
       });
