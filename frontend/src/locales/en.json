@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "timeline": "Timeline",
+    "eligibility": "Eligibility",
+    "vote": "Mock Vote",
+    "chat": "AI Chat",
+    "faq": "FAQs"
+  },
+  "home": {
+    "title": "Empowering Voters with AI",
+    "subtitle": "Learn about the electoral process, check your eligibility, and simulate voting with VoteWise AI.",
+    "getStarted": "Get Started",
+    "features": "Our Features",
+    "chatFeature": "AI Chat Assistant",
+    "chatDesc": "Ask anything about voter registration, EVMs, and the election process.",
+    "timelineFeature": "Step-by-Step Timeline",
+    "timelineDesc": "Understand the entire election journey from registration to result.",
+    "mockFeature": "Mock Voting",
+    "mockDesc": "Experience an EVM simulation safely and privately."
+  },
+  "eligibility": {
+    "title": "Check Your Voter Eligibility",
+    "age": "Age",
+    "citizen": "Are you an Indian Citizen?",
+    "state": "Select State",
+    "check": "Check Eligibility",
+    "eligible": "You are eligible to vote!",
+    "notEligible": "You are not eligible to vote yet."
+  },
+  "mock": {
+    "title": "Mock EVM Simulation",
+    "voterId": "Voter ID",
+    "cast": "Cast Vote",
+    "success": "Your vote has been recorded successfully!",
+    "nota": "None of the Above (NOTA)"
+  }
+}
